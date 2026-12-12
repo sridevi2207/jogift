@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>From Then to Forever ♡</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="hearts" aria-hidden="true"></div>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <main>
+        <!-- Welcome and animated gift -->
+        <section id="welcome" class="page">
+            <p class="eyebrow">A LITTLE SURPRISE, JUST BECAUSE</p>
+            <h1>Hey, Jo! ♡</h1>
+            <p>No special occasion. Just felt like making something for my favourite headache.</p>
+            <button id="unwrap" class="gift-button" aria-label="Unwrap your surprise">
+                <svg viewBox="0 0 240 220" aria-hidden="true">
+                    <ellipse cx="120" cy="205" rx="90" ry="8" fill="#e7cbdc"/>
+                    <rect x="40" y="90" width="160" height="108" rx="8" fill="#c3a1dc"/>
+                    <rect x="104" y="90" width="32" height="108" fill="#f8d3df"/>
+                    <g class="lid">
+                        <path d="M120 70 C20 75 55 -15 120 70 C220 75 185 -15 120 70" fill="none" stroke="#ce759f" stroke-width="13"/>
+                        <rect x="28" y="68" width="184" height="36" rx="6" fill="#a77bc6"/>
+                        <rect x="104" y="68" width="32" height="36" fill="#f8d3df"/>
+                    </g>
+                </svg>
+                <span>Tap to unwrap your surprise ♡</span>
+            </button>
+        </section>
+        <!-- Four personalized surprises -->
+        <section id="surprises" class="page" hidden>
+            <p class="eyebrow">MADE ESPECIALLY FOR</p>
+            <h1 id="dedication" tabindex="-1">Josika Vadivel ♡</h1>
+            <p>A little collection of our past, present and future.</p>
+            <div class="tiles">
+                <button data-panel="photos"><span>📸</span><strong>Our Memories</strong><small>Moments worth keeping</small></button>
+                <button data-panel="funny"><span>😂</span><strong>Our Crazy Moments</strong><small>Our endless nonsense</small></button>
+                <button data-panel="bucket"><span>🌷</span><strong>Our Future Bucket List</strong><small>Memories yet to be made</small></button>
+                <button data-panel="compare"><span>🦋</span><strong>Childhood vs Now</strong><small>Look how far we've come</small></button>
+            </div>
+            <p class="note">Different ages. Different phases. Same bond. ♡</p>
+            <button class="primary" data-panel="letter">One last thing, Jo... 💌</button>
+            <button id="reset" class="quiet">Wrap it again</button>
+        </section>
+        <footer>Made with love by Sriii ♡</footer>
+    </main>
+    <!-- Reusable surprise window -->
+    <dialog id="modal" aria-labelledby="panelTitle">
+        <button id="close" class="close" aria-label="Close">×</button>
+        <h2 id="panelTitle"></h2>
+        <div id="panelContent"></div>
+    </dialog>
+</body>
+</html>
